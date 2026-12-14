@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Biblioteca de componentes UI del Sistema de Rescate y Adopción">
+    <title>Design System - Rescate y Adopción</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="encabezado">
+        <h1>Design System</h1>
+        <p>Sistema de Gestión de Rescate y Adopción Animal</p>
+    </header>
+
+    <main class="contenedor">
+
+        <!-- Sección de botones -->
+        <section class="seccion">
+            <h2>1. Botones</h2>
+            <p>Componentes para realizar diferentes acciones.</p>
+
+            <div class="grupo-componentes">
+                <button type="button" class="btn btn-primario">
+                    Registrar rescate
+                </button>
+
+                <button type="button" class="btn btn-secundario">
+                    Consultar información
+                </button>
+
+                <button type="button" class="btn btn-peligro">
+                    Eliminar registro
+                </button>
+            </div>
+        </section>
+
+        <!-- Sección de formularios -->
+        <section class="seccion">
+            <h2>2. Formularios</h2>
+            <p>Campos para ingresar información de los animales.</p>
+
+            <form class="formulario">
+                <div class="campo">
+                    <label for="nombre">Nombre del animal:</label>
+                    <input
+                        type="text"
+                        id="nombre"
+                        name="nombre"
+                        placeholder="Ingrese el nombre"
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="especie">Especie:</label>
+                    <select id="especie" name="especie">
+                        <option value="">Seleccione una especie</option>
+                        <option value="perro">Perro</option>
+                        <option value="gato">Gato</option>
+                    </select>
+                </div>
+            </form>
+        </section>
+
+        <!-- Sección de tarjetas -->
+        <section class="seccion">
+            <h2>3. Tarjetas de animales</h2>
+            <p>Presentación de información de los animales rescatados.</p>
+
+            <article class="tarjeta">
+                <div class="tarjeta-contenido">
+                    <h3>Max</h3>
+                    <p><strong>Especie:</strong> Perro</p>
+                    <p><strong>Edad:</strong> 2 años</p>
+                    <p><strong>Estado:</strong> En adopción</p>
+                </div>
+            </article>
+        </section>
+
+        <!-- Sección de alertas -->
+        <section class="seccion">
+            <h2>4. Alertas y estados</h2>
+            <p>Identificación visual de la urgencia de cada rescate.</p>
+
+            <div class="grupo-componentes">
+                <span class="badge badge-alta">Urgencia alta</span>
+
+                <span class="badge badge-media">Urgencia media</span>
+
+                <span class="badge badge-baja">Urgencia baja</span>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="pie-pagina">
+        <p>Sistema de Gestión de Rescate y Adopción Animal</p>
+    </footer>
+
+</body>
+</html>

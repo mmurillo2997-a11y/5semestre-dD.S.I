@@ -1,0 +1,278 @@
+
+/* =========================================
+   1. CONFIGURACION DEL DESIGN SYSTEM
+   ========================================= */
+
+/* Variables de colores corporativos */
+:root {
+    --color-primario: #2563A6;
+    --color-secundario: #64748B;
+    --color-exito: #16A34A;
+    --color-error: #DC2626;
+    --color-advertencia: #D97706;
+
+    --color-fondo: #F1F5F9;
+    --color-blanco: #FFFFFF;
+    --color-texto: #1E293B;
+    --color-borde: #CBD5E1;
+
+    --fuente-base: Arial, Helvetica, sans-serif;
+}
+
+/* Modelo de cajas general */
+* {
+    box-sizing: border-box;
+}
+
+/* Tipografia y estilos generales */
+body {
+    margin: 0;
+    font-family: var(--fuente-base);
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    line-height: 1.6;
+}
+
+/* =========================================
+   2. ENCABEZADO Y CONTENEDOR
+   ========================================= */
+
+.encabezado {
+    background-color: var(--color-primario);
+    color: var(--color-blanco);
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.encabezado h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+.encabezado p {
+    margin-bottom: 0;
+}
+
+.contenedor {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+/* =========================================
+   3. SECCIONES DE COMPONENTES
+   ========================================= */
+
+.seccion {
+    background-color: var(--color-blanco);
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.seccion h2 {
+    color: var(--color-primario);
+    margin-top: 0;
+    border-bottom: 2px solid var(--color-borde);
+    padding-bottom: 10px;
+}
+
+.grupo-componentes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: center;
+    margin-top: 20px;
+}
+
+/* =========================================
+   4. BOTONES
+   ========================================= */
+
+.btn {
+    padding: 11px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+/* Boton primario */
+.btn-primario {
+    background-color: var(--color-primario);
+    color: var(--color-blanco);
+}
+
+.btn-primario:hover {
+    background-color: #174675;
+}
+
+/* Boton secundario */
+.btn-secundario {
+    background-color: var(--color-secundario);
+    color: var(--color-blanco);
+}
+
+.btn-secundario:hover {
+    background-color: #475569;
+}
+
+/* Boton de peligro */
+.btn-peligro {
+    background-color: var(--color-error);
+    color: var(--color-blanco);
+}
+
+.btn-peligro:hover {
+    background-color: #991B1B;
+}
+
+/* Estado de enfoque para los botones */
+.btn:focus-visible {
+    outline: 3px solid var(--color-advertencia);
+    outline-offset: 3px;
+}
+
+/* =========================================
+   5. FORMULARIOS
+   ========================================= */
+
+.formulario {
+    max-width: 500px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.campo label {
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+.campo input,
+.campo select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--color-borde);
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: inherit;
+    background-color: var(--color-blanco);
+    color: var(--color-texto);
+}
+
+/* Efecto visual al seleccionar un campo */
+.campo input:focus,
+.campo select:focus {
+    outline: none;
+    border-color: var(--color-primario);
+    box-shadow: 0 0 0 3px rgba(37, 99, 166, 0.20);
+}
+
+/* =========================================
+   6. TARJETAS DE ANIMALES
+   ========================================= */
+
+.tarjeta {
+    max-width: 350px;
+    background-color: var(--color-blanco);
+    border: 1px solid var(--color-borde);
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.15);
+}
+
+.tarjeta-contenido {
+    padding: 20px;
+}
+
+.tarjeta h3 {
+    color: var(--color-primario);
+    margin-top: 0;
+}
+
+/* =========================================
+   7. ALERTAS Y BADGES
+   ========================================= */
+
+.badge {
+    display: inline-block;
+    padding: 6px 13px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Urgencia alta */
+.badge-alta {
+    background-color: #FEE2E2;
+    color: #991B1B;
+}
+
+/* Urgencia media */
+.badge-media {
+    background-color: #FEF3C7;
+    color: #92400E;
+}
+
+/* Urgencia baja */
+.badge-baja {
+    background-color: #DCFCE7;
+    color: #166534;
+}
+
+/* =========================================
+   8. PIE DE PAGINA
+   ========================================= */
+
+.pie-pagina {
+    background-color: var(--color-primario);
+    color: var(--color-blanco);
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* =========================================
+   9. DISEÑO RESPONSIVE
+   ========================================= */
+
+@media (max-width: 600px) {
+
+    .encabezado h1 {
+        font-size: 24px;
+    }
+
+    .contenedor {
+        width: 94%;
+    }
+
+    .seccion {
+        padding: 18px;
+    }
+
+    .grupo-componentes {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .tarjeta {
+        max-width: 100%;
+    }
+}
