@@ -4,25 +4,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sistema de Control de Rescate y Adopción de animales">
     <title>Inicio - Control de Rescate y Adopción</title>
+    <link rel="stylesheet" href="ui-kit/style.css">
 </head>
 <body>
 
-    <header>
+    <header class="encabezado">
         <h1>Sistema de Control de Rescate y Adopción</h1>
         <p>Bienvenidos al refugio de animales</p>
     </header>
 
-    <nav aria-label="Menú principal">
+    <nav class="navegacion" aria-label="Menú principal">
         <ul>
-            <li><a href="index.html">Inicio</a></li>
+            <li><a href="index.html" aria-current="page">Inicio</a></li>
             <li><a href="reportar.html">Reportar animal</a></li>
             <li><a href="rescates.html">Casos de rescate</a></li>
         </ul>
     </nav>
 
-    <main>
-        <section>
+    <main class="contenedor">
+
+        <section class="seccion">
             <h2>Bienvenido a nuestro refugio</h2>
             <p>
                 Este sistema permite organizar y controlar los casos
@@ -31,37 +34,55 @@
             </p>
         </section>
 
-        <section>
+        <section class="seccion">
             <h2>Resumen del refugio</h2>
 
-            <article>
-                <h3>Animales rescatados</h3>
-                <p>Total de animales registrados: 15</p>
-            </article>
+            <div class="paneles">
 
-            <article>
-                <h3>Animales en recuperación</h3>
-                <p>Animales que reciben atención médica: 5</p>
-            </article>
+                <article class="tarjeta">
+                    <div class="tarjeta-contenido">
+                        <h3>Animales rescatados</h3>
+                        <p>Total de animales registrados: 15</p>
+                        <span class="badge badge-media">Registrados</span>
+                    </div>
+                </article>
 
-            <article>
-                <h3>Animales disponibles para adopción</h3>
-                <p>Animales que esperan un nuevo hogar: 10</p>
-            </article>
+                <article class="tarjeta">
+                    <div class="tarjeta-contenido">
+                        <h3>Animales en recuperación</h3>
+                        <p>Animales que reciben atención médica: 5</p>
+                        <span class="badge badge-alta">En atención</span>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="tarjeta-contenido">
+                        <h3>Animales disponibles para adopción</h3>
+                        <p>Animales que esperan un nuevo hogar: 10</p>
+                        <span class="badge badge-baja">Disponibles</span>
+                    </div>
+                </article>
+
+            </div>
         </section>
 
-        <section>
+        <section class="seccion">
             <h2>Accesos principales</h2>
-            <p>
-                <a href="reportar.html">Registrar un nuevo animal rescatado</a>
-            </p>
-            <p>
-                <a href="rescates.html">Consultar los casos registrados</a>
-            </p>
+
+            <div class="accesos">
+                <a class="btn btn-primario" href="reportar.html">
+                    Registrar un nuevo animal rescatado
+                </a>
+
+                <a class="btn btn-secundario" href="rescates.html">
+                    Consultar los casos registrados
+                </a>
+            </div>
         </section>
+
     </main>
 
-    <footer>
+    <footer class="pie-pagina">
         <p>Universidad Técnica de Manabí</p>
         <p>Sistema de Control de Rescate y Adopción</p>
         <p>Todos los derechos reservados.</p>
