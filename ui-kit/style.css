@@ -276,3 +276,207 @@ body {
         max-width: 100%;
     }
 }
+
+/* =========================================
+   10. LAYOUT RESPONSIVE - ACTIVIDAD 6
+   ========================================= */
+
+/* Navegacion principal */
+.navegacion {
+    background-color: var(--color-blanco);
+    padding: 12px 20px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.navegacion ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navegacion a {
+    display: block;
+    color: var(--color-primario);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 14px;
+    border-radius: 6px;
+}
+
+.navegacion a:hover,
+.navegacion a:focus-visible {
+    background-color: var(--color-primario);
+    color: var(--color-blanco);
+}
+
+/* Distribucion principal */
+.contenedor {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.paneles {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.paneles .tarjeta {
+    max-width: none;
+    width: 100%;
+}
+
+.accesos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* Formularios adaptables */
+.formulario {
+    width: 100%;
+    max-width: 650px;
+}
+
+.campo textarea {
+    width: 100%;
+    max-width: 100%;
+    padding: 12px;
+    border: 1px solid var(--color-borde);
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 15px;
+    resize: vertical;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    min-width: 0;
+}
+
+.formulario fieldset {
+    margin-bottom: 20px;
+    border: 1px solid var(--color-borde);
+    border-radius: 6px;
+    padding: 15px;
+}
+
+.formulario button {
+    margin: 5px;
+}
+
+/* Tablas adaptables */
+.tabla-contenedor {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.tabla-rescates {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    background-color: var(--color-blanco);
+}
+
+.tabla-rescates caption {
+    padding: 12px;
+    font-weight: bold;
+    color: var(--color-primario);
+}
+
+.tabla-rescates th,
+.tabla-rescates td {
+    padding: 12px;
+    border: 1px solid var(--color-borde);
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+.tabla-rescates th {
+    background-color: var(--color-primario);
+    color: var(--color-blanco);
+}
+
+.tabla-rescates tbody tr:nth-child(even) {
+    background-color: #EAF1F8;
+}
+
+/* =========================================
+   11. TABLETS Y DISPOSITIVOS MEDIANOS
+   ========================================= */
+
+@media (max-width: 900px) {
+    .paneles {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .contenedor {
+        width: 94%;
+    }
+}
+
+/* =========================================
+   12. TELEFONOS MOVILES
+   ========================================= */
+
+@media (max-width: 767px) {
+
+    .encabezado {
+        padding: 22px 15px;
+    }
+
+    .encabezado h1 {
+        font-size: 24px;
+    }
+
+    .navegacion ul {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 5px;
+    }
+
+    .navegacion a {
+        text-align: center;
+    }
+
+    .contenedor {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    .seccion {
+        padding: 18px;
+    }
+
+    .paneles {
+        grid-template-columns: 1fr;
+    }
+
+    .formulario {
+        max-width: 100%;
+    }
+
+    .formulario button,
+    .accesos .btn {
+        width: 100%;
+        margin: 5px 0;
+    }
+
+    .tabla-rescates th,
+    .tabla-rescates td {
+        padding: 7px 5px;
+        font-size: 13px;
+    }
+
+    .pie-pagina {
+        padding: 15px 10px;
+    }
+}
